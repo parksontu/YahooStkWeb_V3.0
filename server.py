@@ -121,4 +121,4 @@ def chat():
 
 if __name__ == '__main__':
     # Use 0.0.0.0 to make it accessible from the network
-    app.run(host='0.0.0.0', port=8000, debug=True)
+    app.run(host='0.0.0.0', port=8000, debug=False)
